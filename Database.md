@@ -23,6 +23,6 @@ _gamesHistory :_
 ** историю можно хранить строкой, или, например, как-то так: { 'откуда': 'куда', ..  }, где ходы игроков будут чередоваться, либо в отдельных полях для каждого игрока соответственно и аналогично
 
 
-http://ondras.zarovi.cz/sql/demo/
+[here](http://ondras.zarovi.cz/sql/demo/)
 load from server "games_beta"
-https://i.gyazo.com/c3fafe500ad341a2484a7f8da4180224.png
+[or image](https://i.gyazo.com/c3fafe500ad341a2484a7f8da4180224.png)
