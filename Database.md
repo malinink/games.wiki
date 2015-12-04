@@ -25,4 +25,5 @@ _gamesHistory :_
 
 [here](http://ondras.zarovi.cz/sql/demo/)
 load from server "games_beta"
+
 [or image](https://i.gyazo.com/c3fafe500ad341a2484a7f8da4180224.png)
