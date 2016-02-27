@@ -1,2 +1,3 @@
 Welcome to the games wiki!
 ### [[Ideas]]
+### [[Database]]
