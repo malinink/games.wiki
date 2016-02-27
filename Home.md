@@ -1,4 +1,5 @@
 Welcome to the games wiki!
-### [[Ideas]]
-### [[Database]]
-### [[Frontend]]
+- [[Ideas]]
+- [[Database]]
+- [[Frontend]]
+- [[Rules]]
