@@ -1,7 +1,7 @@
 [here](http://ondras.zarovi.cz/sql/demo/)
 **load from server** "games_beta"
 
-**or** [image](https://i.gyazo.com/60b522d6f80726b545c4bd43d992efbf.png)
+**or** [image](https://i.gyazo.com/19a5713392427c9a6c0b0559516eab69.png)
 
 **Users**
 * **id** (int, autoincrement)
@@ -10,6 +10,7 @@
 * password (string) // пароль
 * registration_date (date) // дата регистрации
 * last_visit (date) // дата последнего посещения ресурса
+* is_admin (bool) // является ли пользователь администратором
 
 **Games**
 * **id** (int, autoincrement)
