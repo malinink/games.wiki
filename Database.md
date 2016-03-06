@@ -44,7 +44,7 @@
 
 **Game Types**
 * **id** (int, autoincrement)
-* type_name (int, внешний ключ, связан с **id** таблицы **Game Types**)
+* type_name (string) // название типа игры
 * time_on_turn (int) // время на ход для данного режима игры
 * is_rating (bool) // 0 = игра не рейтинговая, 1 = игра рейтинговая
 
