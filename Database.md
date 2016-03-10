@@ -1,7 +1,7 @@
 [here](http://ondras.zarovi.cz/sql/demo/)
 **load from server** "games_beta"
 
-**or** [image](https://i.gyazo.com/19a5713392427c9a6c0b0559516eab69.png)
+**or** [image](https://i.gyazo.com/ab297e82efe7d30e51649e4c3c4352e0.png)
 
 **Users**
 * **id** (int, autoincrement)
