@@ -8,6 +8,8 @@
 * username (string) // имя пользователя
 * email (string) // электронная почта
 * password (string) // пароль
+* type_id (int, внешний ключ, связан с **id** таблицы **Game Types**)
+* private (bool) // 1 = игра приватная, 0 = игра доступна для просмотра
 * registration_date (date) // дата регистрации
 * last_visit (date) // дата последнего посещения ресурса
 * is_admin (bool) // является ли пользователь администратором
@@ -47,11 +49,6 @@
 * type_name (string) // название типа игры
 * time_on_turn (int) // время на ход для данного режима игры
 * is_rating (bool) // 0 = игра не рейтинговая, 1 = игра рейтинговая
-
-**User Defaults**
-* type_id (int, внешний ключ, связан с **id** таблицы **Game Types**)
-* user_id (int, внешний ключ, связан с **id** таблицы **Users**)
-* private (bool) // 1 = игра приватная, 0 = игра доступна для просмотра
 
 **User Ingame Info**
 * type_id (int, внешний ключ, связан с **id** таблицы **Game Types**)
