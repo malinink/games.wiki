@@ -1,15 +1,15 @@
 [here](http://ondras.zarovi.cz/sql/demo/)
 **load from server** "games_beta"
 
-**or** [image](https://i.gyazo.com/ab297e82efe7d30e51649e4c3c4352e0.png)
+**or** [image](https://i.gyazo.com/29dbdb9080d0ff1b6557ca8c2102699d.png)
 
 **Users**
 * **id** (int, autoincrement)
 * username (string) // имя пользователя
 * email (string) // электронная почта
 * password (string) // пароль
-* type_id (int, внешний ключ, связан с **id** таблицы **Game Types**)
-* private (bool) // 1 = игра приватная, 0 = игра доступна для просмотра
+* default_game_type_id (int, внешний ключ, связан с **id** таблицы **Game Types**)
+* default_game_private (bool) // 1 = игра приватная, 0 = игра доступна для просмотра
 * registration_date (date) // дата регистрации
 * last_visit (date) // дата последнего посещения ресурса
 * is_admin (bool) // является ли пользователь администратором
