@@ -4,7 +4,7 @@
 **or** [image](https://i.gyazo.com/29dbdb9080d0ff1b6557ca8c2102699d.png)
 
 **Users**
-* **id** (int, autoincrement)
+* **id** (int, autoincrement, связан 1:m c UserIngameInfo, UserGame, m:m c User)
 * username (string) // имя пользователя
 * email (string) // электронная почта
 * password (string) // пароль
@@ -15,7 +15,7 @@
 * is_admin (bool) // является ли пользователь администратором
 
 **Games**
-* **id** (int, autoincrement)
+* **id** (int, autoincrement, связан 1:m с Board Info, Turn Info, User Games)
 * type_id (int, внешний ключ, связан с **id** таблицы **Game Types**)
 * private (bool) // 0 = игра публичная, 1 = игра приватная
 * time_started (datetime) // время начала игры
@@ -45,7 +45,7 @@
 * turn_number (int) // номер хода для данной позиции
 
 **Game Types**
-* **id** (int, autoincrement)
+* **id** (int, autoincrement, связан 1:m с UserIngameInfo, Game, User)
 * type_name (string) // название типа игры
 * time_on_turn (int) // время на ход для данного режима игры
 * is_rating (bool) // 0 = игра не рейтинговая, 1 = игра рейтинговая
