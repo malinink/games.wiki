@@ -3,3 +3,4 @@ Welcome to the games wiki!
 - [[Database]]
 - [[Frontend]]
 - [[Rules]]
+- [[Help]]
