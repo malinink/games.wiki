@@ -16,7 +16,7 @@
 
 **Games**
 * **id** (int, autoincrement, связан **1:m** с **Board Info**, **Turn Info**, **User Games**)
-* type_id (int, внешний ключ, связан с **id** таблицы **Game Types**)
+* game_type_id (int, внешний ключ, связан с **id** таблицы **Game Types**)
 * private (bool) // 0 = игра публичная, 1 = игра приватная
 * time_started (datetime) // время начала игры
 * time_finished (datetime) // время завершения игры, если игра не завершена - принимает значение null
