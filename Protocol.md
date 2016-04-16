@@ -1,0 +1,1 @@
+Протокол взаимодействия Client<-->WS  || WS<-->Laravel || Laravel<-->Client 
