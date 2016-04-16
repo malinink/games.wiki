@@ -9,8 +9,11 @@
 ```
 
 # Идентификация
-## Получение токена
-url: /ajax/getToken
+## Запрос на получение токена / Получение токена
+C -> L (Ajax)
+POST /ajax/getToken [
+]
+
 L -> C
 ```
 name: token
@@ -90,12 +93,53 @@ data: [
 
 # Ход
 
-## Ход игрока 
-C -> L
+## Ход игрока / Отчет о совершенном ходе
+C -> L (Ajax)
+```
+POST /ajax/turn/ [
+    game
+    figure
+    x
+    y
+]
+```
+Q: как сдаться?
+
+L -> C
+```
+name: turn
+data: [
+    state: success|failed,
+]
+```
 
 ## Ход в игре
-L -> WS
-
+L -> WS (TURN)
+```
+name: turn,
+data: [
+   game: __ID__,
+   user: __ID__,
+   turn: __ID__,
+   prev: __ID__,
+   event: check|mate|stalemate|surrender|none
+   move: [
+       [figure, x, y],
+       ...
+   ],
+   remove: [
+       [figure],
+       ...
+   ],
+   change: [
+       [figure, type],
+       ...
+   ]
+]
+```
 ## Ход в игре
 WS -> C
+```
+TURN
+```
 
