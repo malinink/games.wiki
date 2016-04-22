@@ -4,7 +4,7 @@
 **or** [image](https://i.gyazo.com/29dbdb9080d0ff1b6557ca8c2102699d.png)
 
 **Users**
-* **id** (int, autoincrement, связан **1:m** c **UserIngameInfo**, **UserGame**, **m:m** c **User**)
+* **id** (int, autoincrement, связан **1:m** c **UserIngameInfo**, **UserGame**, **Token**, **m:m** c **User**)
 * username (string) // имя пользователя
 * email (string) // электронная почта
 * password (string) // пароль
