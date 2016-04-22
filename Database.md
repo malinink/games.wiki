@@ -56,3 +56,8 @@
 * game_rating (int) // рейтинг игрока, изначально равен 1000 (например)
 * games (int) // количество сыгранных игр
 * wins (int) // количество побед
+
+**Tokens**
+* token (string, primary key)
+* user_id (int, внешний ключ, связан с **id** таблицы **Users**)
+* expiration_date (dateTime) // время жизни
