@@ -62,7 +62,7 @@
 * user_id (int, внешний ключ, связан с **id** таблицы **Users**)
 * expiration_date (dateTime) // время жизни
 
-Figure:
+# Figure:
 * 0 - пешка
 * 1 - ладья
 * 2 - конь
