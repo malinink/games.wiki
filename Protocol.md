@@ -92,7 +92,27 @@ data: [
 ```
 
 # Ход
-
+## Старт игры 
+WS -> C 
+```
+name: init
+data: [
+   game: __ID__,
+   turn: __ID__,
+   users: [
+      user1_color: user1_login,
+      user2_color: user2_login
+   ],
+   black: [
+      type: position
+      ...
+   ]
+   white: [
+      type: position
+      ...
+   ]     
+]
+```
 ## Ход игрока / Отчет о совершенном ходе
 C -> L (Ajax)
 ```
