@@ -93,7 +93,7 @@ data: [
 
 # Ход
 ## Старт игры 
-WS -> C 
+L -> WS, WS -> C 
 ```
 name: init
 data: [
