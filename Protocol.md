@@ -108,11 +108,15 @@ data: [
       ]
    ],
    black: [
-      type: position
+      [
+         type, position, id
+      ]
       ...
    ]
    white: [
-      type: position
+      [
+         type, position, id
+      ]
       ...
    ]     
 ]
